@@ -1,0 +1,57 @@
+[tool.poetry]
+name = "tsp-solver"
+version = "0.1.0"
+description = "Advanced Traveling Salesman Problem solver with multiple constraints (time windows, vehicle capacity, impassable routes, rest stops)"
+authors = ["Your Name <your.email@example.com>"]
+readme = "README.md"
+license = "MIT"
+keywords = ["tsp", "optimization", "routing", "logistics", "operations-research"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+]
+
+[tool.poetry.dependencies]
+python = "^3.9"
+numpy = "^1.24.0"
+matplotlib = "^3.7.0"
+scipy = "^1.10.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.0"
+pytest-cov = "^4.1.0"
+black = "^23.7.0"
+flake8 = "^6.1.0"
+mypy = "^1.5.0"
+sphinx = "^7.1.0"
+sphinx-rtd-theme = "^1.3.0"
+
+[tool.poetry.scripts]
+tsp-solve = "tsp_solver.cli:main"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+line-length = 100
+target-version = ['py39']
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = "test_*.py"
+python_classes = "Test*"
+python_functions = "test_*"
+# Coverage options - uncomment if pytest-cov is installed
+# addopts = "--cov=tsp_solver --cov-report=html --cov-report=term-missing"
+
+[tool.mypy]
+python_version = "3.9"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true

@@ -1,0 +1,66 @@
+{
+  "cities": [
+    {
+      "id": 0,
+      "x": 25.0,
+      "y": 25.0,
+      "demand": 0.0,
+      "name": "Warehouse"
+    },
+    {
+      "id": 1,
+      "x": 10.0,
+      "y": 10.0,
+      "demand": 45.0,
+      "name": "Factory 1",
+      "time_window": {
+        "start": 0.0,
+        "end": 30.0
+      }
+    },
+    {
+      "id": 2,
+      "x": 40.0,
+      "y": 10.0,
+      "demand": 50.0,
+      "name": "Factory 2",
+      "time_window": {
+        "start": 0.0,
+        "end": 35.0
+      }
+    },
+    {
+      "id": 3,
+      "x": 40.0,
+      "y": 40.0,
+      "demand": 48.0,
+      "name": "Factory 3",
+      "time_window": {
+        "start": 25.0,
+        "end": 65.0
+      }
+    },
+    {
+      "id": 4,
+      "x": 10.0,
+      "y": 40.0,
+      "demand": 42.0,
+      "name": "Factory 4",
+      "time_window": {
+        "start": 35.0,
+        "end": 75.0
+      }
+    }
+  ],
+  "vehicle": {
+    "capacity": 100.0,
+    "speed": 2.0,
+    "max_distance_before_rest": 50.0,
+    "rest_duration": 8.0
+  },
+  "impassable_routes": [
+    [1, 2],
+    [3, 4]
+  ],
+  "start_city_id": 0
+}
